@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://portafolio-virtual-kappa.vercel.app"><img src="./disponible.svg" alt="Disponible para proyectos: Full Stack, liderazgo técnico y freelance" width="100%"></a>
   <a href="https://portafolio-virtual-kappa.vercel.app"><img src="./contacto-portafolio.svg" alt="Ver portafolio" width="32.5%"></a>
-  <a href="https://www.linkedin.com/in/jhon-jairo-obandoyubailla-b66b7a283"><img src="./contacto-linkedin.svg" alt="LinkedIn" width="32.5%"></a>
+  <a href="https://www.linkedin.com/in/jhon-jairo-obando-yubailla-b66b7a283/"><img src="./contacto-linkedin.svg" alt="LinkedIn" width="32.5%"></a>
   <a href="mailto:jhonob17@gmail.com"><img src="./contacto-correo.svg" alt="Escríbeme" width="32.5%"></a>
 </p>
 

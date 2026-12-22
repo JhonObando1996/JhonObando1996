@@ -8,9 +8,25 @@
 
 ## 🥅 Patea un penal
 
-Haz clic en el lado del arco al que quieres patear:
+Elige un lado. El tiro se ve aquí mismo:
 
-<p align="center"><a href="https://github.com/JhonObando1996/JhonObando1996/blob/main/penal-izquierda.md"><img src="./zona-izquierda.svg" alt="Patear: izquierda" width="33%"></a><a href="https://github.com/JhonObando1996/JhonObando1996/blob/main/penal-centro.md"><img src="./zona-centro.svg" alt="Patear: centro" width="33%"></a><a href="https://github.com/JhonObando1996/JhonObando1996/blob/main/penal-derecha.md"><img src="./zona-derecha.svg" alt="Patear: derecha" width="33%"></a></p>
+<details>
+<summary><a name="patear-izquierda"><img src="./boton-izquierda.svg" alt="Patear a la izquierda" width="94%"></a></summary>
+<br>
+<a name="resultado-izquierda"><img src="./penal-izquierda.svg" alt="Gol" width="100%"></a>
+</details>
+
+<details>
+<summary><a name="patear-centro"><img src="./boton-centro.svg" alt="Patear al centro" width="94%"></a></summary>
+<br>
+<a name="resultado-centro"><img src="./penal-centro.svg" alt="El arquero ataja" width="100%"></a>
+</details>
+
+<details>
+<summary><a name="patear-derecha"><img src="./boton-derecha.svg" alt="Patear a la derecha" width="94%"></a></summary>
+<br>
+<a name="resultado-derecha"><img src="./penal-derecha.svg" alt="Gol" width="100%"></a>
+</details>
 
 ## 🟡⚫ Ficha del jugador
 

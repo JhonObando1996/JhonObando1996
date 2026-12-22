@@ -14,19 +14,20 @@ Tanda de 5 tiros. Toca la izquierda, el centro o la derecha del arco:
 
 ## 🟡⚫ Ficha del jugador
 
-- **Posición:** desarrollador full stack
-- **Formación:** ingeniero en sistemas
-- **Fuera de la cancha:** fútbol, caminar y más código
+<p align="center">
+  <img src="./ficha.svg" alt="Ficha: posición: Desarrollador Full Stack; cancha: Quito, Ecuador; experiencia: Casi 3 años; especialidad: Banca y fintech · Web · Móvil; formación: Ing. en Sistemas Computacionales; fuera de juego: Fútbol, caminar y más código" width="415">
+  <img src="./alineacion.svg" alt="Alineación 4-3-3: Git, SQL Server, PostgreSQL, Docker, Python, Java, Spring Boot, NestJS, Angular, React, TypeScript" width="415">
+</p>
 
-## ⚽ Mi equipo titular
+## 🔄 También entran a la cancha
 
 <p>
-  <img src="https://img.shields.io/badge/TypeScript-FFD100?style=for-the-badge&logo=typescript&logoColor=black" alt="TypeScript">
-  <img src="https://img.shields.io/badge/JavaScript-0a0a0a?style=for-the-badge&logo=javascript&logoColor=FFD100" alt="JavaScript">
-  <img src="https://img.shields.io/badge/React-FFD100?style=for-the-badge&logo=react&logoColor=black" alt="React">
+  <img src="https://img.shields.io/badge/JavaScript-FFD100?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
   <img src="https://img.shields.io/badge/Tailwind_CSS-0a0a0a?style=for-the-badge&logo=tailwindcss&logoColor=FFD100" alt="Tailwind CSS">
-  <img src="https://img.shields.io/badge/Java-FFD100?style=for-the-badge&logo=openjdk&logoColor=black" alt="Java">
-  <img src="https://img.shields.io/badge/Python-0a0a0a?style=for-the-badge&logo=python&logoColor=FFD100" alt="Python">
+  <img src="https://img.shields.io/badge/Next.js-FFD100?style=for-the-badge&logo=nextdotjs&logoColor=black" alt="Next.js">
+  <img src="https://img.shields.io/badge/React_Native-0a0a0a?style=for-the-badge&logo=react&logoColor=FFD100" alt="React Native">
+  <img src="https://img.shields.io/badge/MongoDB-FFD100?style=for-the-badge&logo=mongodb&logoColor=black" alt="MongoDB">
+  <img src="https://img.shields.io/badge/MySQL-0a0a0a?style=for-the-badge&logo=mysql&logoColor=FFD100" alt="MySQL">
 </p>
 
 ## 🏆 Partidos destacados

@@ -1,19 +1,30 @@
-// Genera calendario.svg con las contribuciones reales del usuario.
+// Genera calendario.svg con las contribuciones reales del año en curso (enero a diciembre).
+// Cada 1 de enero empieza una temporada nueva, sin tocar nada.
 import { writeFileSync } from "node:fs";
 
 const usuario = process.env.USUARIO;
+const anio = Number(new Intl.DateTimeFormat("en", { year: "numeric", timeZone: "America/Guayaquil" }).format(new Date()));
 const respuesta = await fetch("https://api.github.com/graphql", {
   method: "POST",
   headers: { Authorization: `Bearer ${process.env.GITHUB_TOKEN}`, "Content-Type": "application/json" },
   body: JSON.stringify({
-    query: `query($u:String!){user(login:$u){contributionsCollection{contributionCalendar{
+    query: `query($u:String!,$d:DateTime!,$h:DateTime!){user(login:$u){contributionsCollection(from:$d,to:$h){contributionCalendar{
       totalContributions weeks{contributionDays{date weekday contributionCount contributionLevel}}}}}}`,
-    variables: { u: usuario },
+    variables: { u: usuario, d: `${anio}-01-01T00:00:00Z`, h: `${anio}-12-31T23:59:59Z` },
   }),
 });
 const json = await respuesta.json();
 if (!json.data?.user) throw new Error("GitHub no devolvió datos: " + JSON.stringify(json));
-const { totalContributions: total, weeks } = json.data.user.contributionsCollection.contributionCalendar;
+const { totalContributions: total, weeks: datos } = json.data.user.contributionsCollection.contributionCalendar;
+
+// Arma el año completo: los días que aún no llegan quedan vacíos en su lugar fijo.
+const porFecha = new Map(datos.flatMap((w) => w.contributionDays).map((d) => [d.date, d]));
+const weeks = [];
+for (let t = Date.UTC(anio, 0, 1); t <= Date.UTC(anio, 11, 31); t += 864e5) {
+  const date = new Date(t).toISOString().slice(0, 10), weekday = new Date(t).getUTCDay();
+  if (!weeks.length || weekday === 0) weeks.push({ contributionDays: [] });
+  weeks.at(-1).contributionDays.push(porFecha.get(date) ?? { date, weekday, contributionCount: 0, contributionLevel: "NONE" });
+}
 
 // BSC se dibuja sobre los cuadritos: 7 filas, una por dia de la semana.
 const LETRAS = [
@@ -24,13 +35,13 @@ const LETRAS = [
 const filas = Array.from({ length: 7 }, (_, f) => LETRAS.map((l) => l[f]).join("....."));
 const enPalabra = (col, fila) => filas[fila][col - Math.floor((weeks.length - filas[0].length) / 2)] === "#";
 // Dentro de la palabra: contorno si no hubo actividad, amarillo vivo si la hubo. Fuera: amarillo opaco.
-const FONDO = { NONE: "#1a1a1a", FIRST_QUARTILE: "#2e2810", SECOND_QUARTILE: "#383112", THIRD_QUARTILE: "#443b14", FOURTH_QUARTILE: "#524716" };
-const COLOR = { NONE: "#4a3d00", FIRST_QUARTILE: "#D9B200", SECOND_QUARTILE: "#E8BE00", THIRD_QUARTILE: "#F5C900", FOURTH_QUARTILE: "#FFD91A" };
+const FONDO = { NONE: "#1c1c1c", FIRST_QUARTILE: "#5a4b0e", SECOND_QUARTILE: "#685710", THIRD_QUARTILE: "#766312", FOURTH_QUARTILE: "#857014" };
+const COLOR = { NONE: "#2b2503", FIRST_QUARTILE: "#F7CB00", SECOND_QUARTILE: "#FFD100", THIRD_QUARTILE: "#FFDC33", FOURTH_QUARTILE: "#FFE76B" };
 const MES = ["Ene", "Feb", "Mar", "Abr", "May", "Jun", "Jul", "Ago", "Sep", "Oct", "Nov", "Dic"];
 const X = 60, Y = 112, P = 17, DUR = 12;
 const fin = X + weeks.length * P, W = fin + 27, H = 272;
 const pinta = (i, d) => !enPalabra(i, d.weekday) ? `fill="${FONDO[d.contributionLevel]}"`
-  : `fill="${COLOR[d.contributionLevel]}"` + (d.contributionCount ? "" : ` stroke="#B89600" stroke-width="1.5"`);
+  : `fill="${COLOR[d.contributionLevel]}"` + (d.contributionCount ? "" : ` stroke="#9c8000" stroke-width="1.5"`);
 let celdas = "", meses = "", anterior = -1, ultimaX = -99;
 
 weeks.forEach((s, i) => {
@@ -41,9 +52,9 @@ weeks.forEach((s, i) => {
     s.contributionDays.map((d) => `<rect x="${x}" y="${Y + d.weekday * P}" width="13" height="13" rx="3" ${pinta(i, d)}><title>${d.date}: ${d.contributionCount}</title></rect>`).join("") + "</g>";
 });
 const muestra = (x, atrib, t) => `<rect x="${x}" y="243" width="13" height="13" rx="3" ${atrib}/><text x="${x + 19}" y="254">${t}</text>`;
-const leyenda = muestra(X, `fill="${COLOR.FOURTH_QUARTILE}"`, "Día activo dentro de BSC") + muestra(X + 180, `fill="${COLOR.NONE}" stroke="#B89600" stroke-width="1.5"`, "Por completar") + muestra(X + 300, `fill="${FONDO.FOURTH_QUARTILE}"`, "Día activo fuera de BSC");
+const leyenda = muestra(X, `fill="${COLOR.FOURTH_QUARTILE}"`, "Día activo dentro de BSC") + muestra(X + 180, `fill="${COLOR.NONE}" stroke="#9c8000" stroke-width="1.5"`, "Por completar") + muestra(X + 300, `fill="${FONDO.FOURTH_QUARTILE}"`, "Día activo fuera de BSC");
 
-writeFileSync("calendario.svg", `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${total} contribuciones en el último año">
+writeFileSync("calendario.svg", `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Temporada ${anio}: ${total} contribuciones">
 <style>text{font-family:'Segoe UI',Arial,Helvetica,sans-serif;font-size:12px;fill:#c9c2a4}
 .c{animation:c ${DUR}s linear infinite}@keyframes c{0%{filter:brightness(2)}7%,100%{filter:none}}
 .b{animation:b ${DUR}s linear infinite}@keyframes b{to{transform:translateX(${fin - X}px)}}
@@ -51,7 +62,7 @@ writeFileSync("calendario.svg", `<svg xmlns="http://www.w3.org/2000/svg" viewBox
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <rect width="${W}" height="${H}" rx="14" fill="#0a0a0a"/>
 <path d="M14 0H${W - 14}A14 14 0 0 1 ${W} 14H0A14 14 0 0 1 14 0Z" fill="#FFD100"/><path d="M0 14H${W}V18H0Z" fill="#D71920"/>
-<text x="24" y="52" style="font-size:20px;font-weight:800;fill:#FFD100">${total} contribuciones en el último año</text>
+<text x="24" y="52" style="font-size:20px;font-weight:800;fill:#FFD100">Temporada ${anio} · ${total} contribuciones</text>
 ${meses}<text x="24" y="${Y + P + 11}">Lun</text><text x="24" y="${Y + 3 * P + 11}">Mié</text><text x="24" y="${Y + 5 * P + 11}">Vie</text>
 ${celdas}
 <path d="M${X} 84H${fin}" stroke="#FFD100" stroke-opacity=".35" stroke-width="2"/>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 150" width="580" height="150" role="img" aria-label="OBY ESSENCE: Tienda de esencias de perfume">
+<style>.s{animation:s 5s 0.6s ease-in-out infinite}@keyframes s{0%{transform:none}45%,100%{transform:translateX(900px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<clipPath id="k"><rect width="580" height="150" rx="14"/></clipPath><g clip-path="url(#k)"><rect width="580" height="150" fill="#141414"/><path d="M0 0H135L95 150H0Z" fill="#FFD100"/><path d="M143 0H151L111 150H103Z" fill="#D71920"/>
+<path class="s" d="M-160 0H-90L-130 150H-200Z" fill="#fff" fill-opacity=".14"/>
+<text font-family="'Segoe UI',Arial,Helvetica,sans-serif" x="56" y="100" text-anchor="middle" font-size="70" font-weight="900" fill="#0a0a0a">9</text>
+<text font-family="'Segoe UI',Arial,Helvetica,sans-serif" x="170" y="54" font-size="31" font-weight="800" fill="#fff">OBY ESSENCE</text><text font-family="'Segoe UI',Arial,Helvetica,sans-serif" x="170" y="86" font-size="20" fill="#d8d2b8">Tienda de esencias de perfume</text>
+<text font-family="Consolas,'Courier New',monospace" x="170" y="122" font-size="18" font-weight="700" fill="#FFD100">VER SITIO →</text></g></svg>

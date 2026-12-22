@@ -50,10 +50,10 @@ Elige un lado. El tiro se ve aquí mismo:
 Haz clic en una tarjeta para ver el proyecto:
 
 <p align="center">
-  <a href="https://github.com/JhonObando1996/marketlab"><img src="./card-marketlab.svg" alt="marketlab (TypeScript)" width="49%"></a>
-  <a href="https://github.com/JhonObando1996/inventarios"><img src="./card-inventarios.svg" alt="inventarios (Java)" width="49%"></a>
-  <a href="https://github.com/JhonObando1996/backend-easy-dry"><img src="./card-backend-easy-dry.svg" alt="backend-easy-dry (TypeScript)" width="49%"></a>
-  <a href="https://github.com/JhonObando1996/AplicativoKrakedev"><img src="./card-aplicativokrakedev.svg" alt="AplicativoKrakedev (JavaScript)" width="49%"></a>
+  <a href="https://portafolio-virtual-kappa.vercel.app"><img src="./card-portafolio-virtual.svg" alt="Portafolio Virtual: Mi sitio web personal" width="49%"></a>
+  <a href="https://obyessence.vercel.app"><img src="./card-obyessence.svg" alt="OBY ESSENCE: Tienda de esencias de perfume" width="49%"></a>
+  <a href="https://comandos-dev.vercel.app"><img src="./card-comandos-dev.svg" alt="comandos-dev: Comandos para programadores" width="49%"></a>
+  <a href="https://github.com/JhonObando1996/portafolio-analisis-datos-camaron"><img src="./card-datos-camaron.svg" alt="Análisis de datos: Planta procesadora de camarón" width="49%"></a>
 </p>
 
 ## 📅 Mi temporada

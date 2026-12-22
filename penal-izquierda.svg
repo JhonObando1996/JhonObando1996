@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" width="800" height="340" role="img" aria-label="Penal: ¡GOOOL!">
+<style>.b{animation:b 4s infinite}@keyframes b{0%,20%{transform:none;animation-timing-function:ease-out}38%,100%{transform:translate(-190px,-165px) scale(.75)}}
+.k{animation:k 4s infinite}@keyframes k{0%,22%{transform:none;animation-timing-function:ease-out}40%,100%{transform:translate(120px,10px) rotate(65deg)}}
+.t{animation:t 4s infinite}@keyframes t{0%,40%{opacity:0}46%,100%{opacity:1}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="800" height="340" rx="16" fill="#0a0a0a"/><path d="M0 230H800V324A16 16 0 0 1 784 340H16A16 16 0 0 1 0 324Z" fill="#1f6b35"/>
+<path d="M180 82V230M210 82V230M240 82V230M270 82V230M300 82V230M330 82V230M360 82V230M390 82V230M420 82V230M450 82V230M480 82V230M510 82V230M540 82V230M570 82V230M600 82V230M630 82V230M152 100H648M152 122H648M152 144H648M152 166H648M152 188H648M152 210H648" stroke="#fff" stroke-opacity=".22"/>
+<path d="M150 232V80H650V232" fill="none" stroke="#fff" stroke-width="8"/>
+<g transform="translate(400 180)"><g class="k"><circle cy="-52" r="14" fill="#e0ac7e"/><path d="M-18-34H18L15 12H-15Z" fill="#D71920"/><path d="M-16-28-44-58M16-28 44-58" stroke="#D71920" stroke-width="11" stroke-linecap="round"/><path d="M-8 12-13 48M8 12 13 48" stroke="#ddd" stroke-width="11" stroke-linecap="round"/></g></g>
+<g transform="translate(400 296)"><g class="b"><g transform="scale(1.1)"><circle r="19" fill="#fff" stroke="#0a0a0a" stroke-width="1.5"/><path d="M0-8 7.6-2.5 4.7 6.5H-4.7L-7.6-2.5Z" fill="#0a0a0a"/><path d="M0-8V-18M7.6-2.5 17-6M4.7 6.5 11 15M-4.7 6.5-11 15M-7.6-2.5-17-6" stroke="#0a0a0a" stroke-width="2.5"/></g></g></g>
+<text class="t" font-family="'Segoe UI',Arial,Helvetica,sans-serif" x="400" y="56" text-anchor="middle" font-size="48" font-weight="900" fill="#FFD100">¡GOOOL!</text></svg>

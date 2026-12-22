@@ -8,9 +8,9 @@
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Full_Stack-0a0a0a?style=for-the-badge" alt="Full Stack">
   <img src="https://img.shields.io/badge/Hincha_de-Barcelona_SC-FFD100?style=for-the-badge&labelColor=0a0a0a" alt="Hincha de Barcelona SC">
   <img src="https://img.shields.io/badge/Ecuador-D71920?style=for-the-badge" alt="Ecuador">
-  <img src="https://img.shields.io/badge/Full_Stack-0a0a0a?style=for-the-badge" alt="Full Stack">
 </p>
 
 ## 🥅 Patea un penal

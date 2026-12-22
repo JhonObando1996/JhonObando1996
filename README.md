@@ -8,25 +8,9 @@
 
 ## 🥅 Patea un penal
 
-Elige un lado. El tiro se ve aquí mismo:
+Toca la izquierda, el centro o la derecha del arco:
 
-<details>
-<summary><a name="patear-izquierda"><img src="./boton-izquierda.svg" alt="Patear a la izquierda" width="94%"></a></summary>
-<br>
-<a name="resultado-izquierda"><img src="./penal-izquierda.svg" alt="Gol" width="100%"></a>
-</details>
-
-<details>
-<summary><a name="patear-centro"><img src="./boton-centro.svg" alt="Patear al centro" width="94%"></a></summary>
-<br>
-<a name="resultado-centro"><img src="./penal-centro.svg" alt="El arquero ataja" width="100%"></a>
-</details>
-
-<details>
-<summary><a name="patear-derecha"><img src="./boton-derecha.svg" alt="Patear a la derecha" width="94%"></a></summary>
-<br>
-<a name="resultado-derecha"><img src="./penal-derecha.svg" alt="Gol" width="100%"></a>
-</details>
+<p align="center"><a href="https://penales-github.vercel.app/api/patear?lado=izquierda"><img src="https://penales-github.vercel.app/api/arco?zona=izquierda" alt="Patear: izquierda" width="33%"></a><a href="https://penales-github.vercel.app/api/patear?lado=centro"><img src="https://penales-github.vercel.app/api/arco?zona=centro" alt="Patear: centro" width="33%"></a><a href="https://penales-github.vercel.app/api/patear?lado=derecha"><img src="https://penales-github.vercel.app/api/arco?zona=derecha" alt="Patear: derecha" width="33%"></a></p>
 
 ## 🟡⚫ Ficha del jugador
 

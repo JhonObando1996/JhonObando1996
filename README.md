@@ -8,22 +8,9 @@
 
 ## 🥅 Patea un penal
 
-Elige un lado y haz clic:
+Haz clic en el lado del arco al que quieres patear:
 
-<details>
-<summary><b>⬅️ A la izquierda</b></summary>
-<img src="./penal-izquierda.svg" alt="Gol a la izquierda" width="100%">
-</details>
-
-<details>
-<summary><b>⬆️ Al centro</b></summary>
-<img src="./penal-centro.svg" alt="El arquero ataja al centro" width="100%">
-</details>
-
-<details>
-<summary><b>➡️ A la derecha</b></summary>
-<img src="./penal-derecha.svg" alt="Gol a la derecha" width="100%">
-</details>
+<p align="center"><a href="https://github.com/JhonObando1996/JhonObando1996/blob/main/penal-izquierda.md"><img src="./zona-izquierda.svg" alt="Patear: izquierda" width="33%"></a><a href="https://github.com/JhonObando1996/JhonObando1996/blob/main/penal-centro.md"><img src="./zona-centro.svg" alt="Patear: centro" width="33%"></a><a href="https://github.com/JhonObando1996/JhonObando1996/blob/main/penal-derecha.md"><img src="./zona-derecha.svg" alt="Patear: derecha" width="33%"></a></p>
 
 ## 🟡⚫ Ficha del jugador
 

@@ -1,6 +1,13 @@
 <img src="./banner.svg" alt="Jhon Obando, ingeniero en sistemas y desarrollador full stack" width="100%">
 
 <p align="center">
+  <a href="https://portafolio-virtual-kappa.vercel.app"><img src="./disponible.svg" alt="Disponible para proyectos: Full Stack, liderazgo técnico y freelance" width="100%"></a>
+  <a href="https://portafolio-virtual-kappa.vercel.app"><img src="./contacto-portafolio.svg" alt="Ver portafolio" width="32.5%"></a>
+  <a href="https://www.linkedin.com/in/jhon-jairo-obandoyubailla-b66b7a283"><img src="./contacto-linkedin.svg" alt="LinkedIn" width="32.5%"></a>
+  <a href="mailto:jhonob17@gmail.com"><img src="./contacto-correo.svg" alt="Escríbeme" width="32.5%"></a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Hincha_de-Barcelona_SC-FFD100?style=for-the-badge&labelColor=0a0a0a" alt="Hincha de Barcelona SC">
   <img src="https://img.shields.io/badge/Ecuador-D71920?style=for-the-badge" alt="Ecuador">
   <img src="https://img.shields.io/badge/Full_Stack-0a0a0a?style=for-the-badge" alt="Full Stack">
